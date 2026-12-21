@@ -53,7 +53,7 @@
   }
   .lang-dropdown a:hover{background:#f1f2f5;color:var(--accent);}
   .lang-dropdown a.active{background:#f1f2f5;color:var(--accent);}
-  .flag{font-size:16px;line-height:1;}
+  .flag{font-size:10px;font-weight:800;line-height:1;color:#fff;background:#3a5a8c;padding:3px 5px;border-radius:3px;letter-spacing:0.02em;min-width:22px;text-align:center;display:inline-block;}
   .header-actions{display:flex;align-items:center;gap:18px;}
   .cart-btn{
     background:var(--accent);color:#fff;border:none;border-radius:3px;
@@ -199,7 +199,7 @@
 <input type="checkbox" id="nav-toggle">
 <header>
   <div class="wrap">
-    <div class="logo">good<span>cow</span></div>
+    <a href="#" class="logo"><img src="assets/logo-header.png" alt="GoodCow Packaging" style="height:40px;display:block;"></a>
     <nav>
       <a href="#">Konteineri</a>
       <a href="#">Paplātes</a>
@@ -209,17 +209,17 @@
     </nav>
     <div class="header-actions">
       <div class="lang-switch">
-        <div class="lang-current"><span class="flag">🇱🇻</span> LV ▾</div>
+        <div class="lang-current"><span class="flag">LV</span> LV ▾</div>
         <div class="lang-dropdown">
-          <a href="#" class="active"><span class="flag">🇱🇻</span> Latviski</a>
-          <a href="#"><span class="flag">🇬🇧</span> English</a>
-          <a href="#"><span class="flag">🇩🇪</span> Deutsch</a>
-          <a href="#"><span class="flag">🇱🇹</span> Lietuvių</a>
-          <a href="#"><span class="flag">🇪🇪</span> Eesti</a>
-          <a href="#"><span class="flag">🇫🇮</span> Suomi</a>
-          <a href="#"><span class="flag">🇸🇪</span> Svenska</a>
-          <a href="#"><span class="flag">🇳🇱</span> Nederlands</a>
-          <a href="#"><span class="flag">🇵🇱</span> Polski</a>
+          <a href="#" class="active"><span class="flag">LV</span> Latviski</a>
+          <a href="#"><span class="flag">GB</span> English</a>
+          <a href="#"><span class="flag">DE</span> Deutsch</a>
+          <a href="#"><span class="flag">LT</span> Lietuvių</a>
+          <a href="#"><span class="flag">EE</span> Eesti</a>
+          <a href="#"><span class="flag">FI</span> Suomi</a>
+          <a href="#"><span class="flag">SE</span> Svenska</a>
+          <a href="#"><span class="flag">NL</span> Nederlands</a>
+          <a href="#"><span class="flag">PL</span> Polski</a>
         </div>
       </div>
       <button class="cart-btn">Grozs · 0</button>
