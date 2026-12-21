@@ -81,8 +81,7 @@
 
   .hero{
     background:var(--paper-alt);color:var(--ink);
-    display:grid;grid-template-columns:1.15fr 0.85fr;gap:60px;
-    align-items:center;padding:100px 0 110px;
+    padding:64px 0 80px;
     position:relative;overflow:hidden;
   }
   .hero::before{
@@ -120,7 +119,9 @@
     position:relative;overflow:hidden;
     box-shadow:0 20px 50px rgba(47,111,176,0.12);
   }
-  .hero-visual-emoji{font-size:120px;opacity:0.9;}
+  .hero-collage{display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,1fr);width:100%;height:100%;gap:2px;}
+  .hero-collage-item{overflow:hidden;background:var(--paper-alt);}
+  .hero-collage-item img{width:100%;height:100%;object-fit:cover;display:block;}
   .hero-badge{
     position:absolute;bottom:24px;left:24px;background:rgba(16,36,62,0.9);
     border:1px solid var(--line);border-radius:4px;padding:10px 16px;font-size:13px;color:#fff;
@@ -130,7 +131,7 @@
   .trust-strip .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;}
   .trust-item{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;opacity:0.9;}
 
-  section{padding:80px 0;}
+  section{padding:64px 0;}
   .section-head{margin-bottom:46px;max-width:620px;}
   .section-eyebrow{color:var(--accent);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:12px;}
   .section-head h2{font-size:34px;font-weight:800;letter-spacing:-0.01em;margin-bottom:12px;}
@@ -278,7 +279,7 @@
 <input type="checkbox" id="nav-toggle">
 <header>
   <div class="wrap">
-    <a href="#" class="logo"><img src="assets/logo-header.png" alt="GoodCow Packaging" style="height:40px;display:block;"></a>
+    <a href="#" class="logo"><img src="../../assets/logo-header.png" alt="GoodCow Packaging" style="height:40px;display:block;"></a>
     <nav>
       <a href="#">Konteineri</a>
       <a href="#">Paplātes</a>
@@ -326,9 +327,15 @@
       </div>
     </div>
     <div class="hero-visual">
-      <div class="hero-visual-emoji">📦</div>
-      <div class="hero-badge">ISO · Food-Grade · Recyclable</div>
-    </div>
+  <div class="hero-collage">
+    <div class="hero-collage-item"><img src="https://www.tarapro.lv/image/cache/catalog/Plastic%20containers%20and%20buckets/Vitalplast/KP%20250_115%20T1/PP-trauks-apals-250-ml-ar-vaku-KP-250-115-T1-Horeca-1200x630.jpg" alt="PP apaļais trauks" loading="lazy"></div>
+    <div class="hero-collage-item"><img src="https://www.tarapro.lv/image/cache/catalog/Plastic%20containers%20and%20buckets/Vitalplast/PP%20180_120%20T1/PP-trauks-taisnsturis-180-ml-ar-vaku-PR-180-120-T-1-Piena-nozare-1200x630.jpg" alt="PP taisnstūra trauks" loading="lazy"></div>
+    <div class="hero-collage-item"><img src="https://www.tarapro.lv/image/cache/catalog/Salad%20bowls/Salātu%20trauki%20-%20500x333-1200x630.jpg" alt="Salātu trauks" loading="lazy"></div>
+    <div class="hero-collage-item"><img src="https://www.tarapro.lv/image/cache/catalog/Carton%20boxes%20and%20cases/Kartona-kastes-412x310x148h-mm-KK-412x310x148h-Kartona-kastes-un-karbas-1200x630.jpg" alt="Kartona kaste" loading="lazy"></div>
+  </div>
+  <div class="hero-badge">ISO · Food-Grade · Recyclable</div>
+</div>
+</div>
   </div>
 </div>
 
