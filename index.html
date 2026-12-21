@@ -6,15 +6,15 @@
 <title>GoodCow — Industrial Packaging Solutions</title>
 <style>
   :root{
-    --ink:#0b1220;
-    --navy:#101a2c;
-    --navy-light:#18253c;
-    --steel:#8793a6;
-    --paper:#f4f5f7;
-    --accent:#d6281f;
-    --accent-dark:#a91f18;
-    --line:#26324a;
-    --line-light:#e2e4e9;
+    --ink:#10243e;
+    --navy:#2f6fb0;
+    --navy-light:#eaf3fb;
+    --steel:#5b7694;
+    --paper:#ffffff;
+    --accent:#2f6fb0;
+    --accent-dark:#1f5490;
+    --line:#dfe8f1;
+    --line-light:#e9eef4;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
   body{
@@ -26,19 +26,20 @@
   .wrap{max-width:1220px;margin:0 auto;padding:0 28px;}
 
   header{
-    background:var(--navy);color:#fff;
+    background:#fff;color:var(--ink);
     position:sticky;top:0;z-index:50;
+    border-bottom:1px solid var(--line-light);
   }
   header .wrap{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;}
-  .logo{font-size:21px;font-weight:800;letter-spacing:-0.01em;color:#fff;text-transform:uppercase;}
+  .logo{font-size:21px;font-weight:800;letter-spacing:-0.01em;color:var(--ink);text-transform:uppercase;}
   .logo span{color:var(--accent);}
   nav{display:flex;gap:30px;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:0.03em;}
-  nav a{color:#fff;text-decoration:none;opacity:0.8;}
+  nav a{color:var(--ink);text-decoration:none;opacity:0.7;}
   nav a:hover{opacity:1;}
   .lang-switch{position:relative;font-size:13px;font-weight:600;}
   .lang-current{
     display:flex;align-items:center;gap:6px;padding:7px 12px;border-radius:4px;
-    cursor:pointer;border:1px solid var(--line);background:var(--navy-light);color:#fff;
+    cursor:pointer;border:1px solid var(--line-light);background:var(--navy-light);color:var(--ink);
   }
   .lang-dropdown{
     display:none;position:absolute;top:calc(100% + 6px);right:0;background:#fff;
@@ -62,7 +63,7 @@
   .cart-btn:hover{background:var(--accent-dark);}
 
   .hero{
-    background:var(--ink);color:#fff;
+    background:var(--navy-light);color:var(--ink);
     display:grid;grid-template-columns:1.15fr 0.85fr;gap:60px;
     align-items:center;padding:100px 0 110px;
     position:relative;overflow:hidden;
@@ -90,20 +91,21 @@
   }
   .btn-primary:hover{background:var(--accent-dark);}
   .btn-ghost{
-    background:transparent;color:#fff;border:1.5px solid var(--line);
+    background:transparent;color:var(--ink);border:1.5px solid var(--ink);
     border-radius:3px;padding:16px 32px;font-size:14px;font-weight:700;cursor:pointer;
     text-transform:uppercase;letter-spacing:0.03em;
   }
-  .btn-ghost:hover{border-color:#fff;}
+  .btn-ghost:hover{background:var(--ink);color:#fff;}
   .hero-visual{
-    background:var(--navy-light);
-    border:1px solid var(--line);
+    background:#ffffff;
+    border:1px solid var(--line-light);
     border-radius:4px;height:420px;display:flex;align-items:center;justify-content:center;
     position:relative;overflow:hidden;
+    box-shadow:0 20px 50px rgba(47,111,176,0.12);
   }
   .hero-visual-emoji{font-size:120px;opacity:0.9;}
   .hero-badge{
-    position:absolute;bottom:24px;left:24px;background:rgba(11,18,32,0.85);
+    position:absolute;bottom:24px;left:24px;background:rgba(16,36,62,0.9);
     border:1px solid var(--line);border-radius:4px;padding:10px 16px;font-size:13px;color:#fff;
   }
 
@@ -276,16 +278,16 @@
         </div>
       </div>
       <div class="prod-card">
-        <div class="prod-img"><img src="https://www.tarapro.lv/image/cache/catalog/gofreti-vakuuma-maisi-rullos-250mm-300mm-90-mikroni-1200x630.jpg" alt="Gofrēti vakuuma maisi ruļļos 300mm×6000mm, 90 mikroni" style="width:100%;height:100%;object-fit:cover;" loading="lazy"></div>
+        <div class="prod-img"><img src="https://www.tarapro.lv/image/cache/catalog/Bags/Vacuum%20bags/vakuuma-maisi-200x400-mm-pape-65-mikroni-1200x630.jpg" alt="Pārtikas vakuuma maisi 200x400mm, PA/PE, 65 mikroni" style="width:100%;height:100%;object-fit:cover;" loading="lazy"></div>
         <div class="prod-body">
-          <h4>Gofrēti vakuuma maisi ruļļos 300mm×6000mm, 90 mikroni</h4>
+          <h4>Pārtikas vakuuma maisi 200x400mm, PA/PE, 65 mikroni</h4>
           <div class="price">€3.80</div>
         </div>
       </div>
       <div class="prod-card">
-        <div class="prod-img"><img src="https://www.tarapro.lv/image/cache/catalog/Bags/Vacuum%20goffer%20bags/vakuuma-maisi-gofreti-150x200-mm-pa-pe-82-mikroni-liellopa-gala-steiks-1200x630.jpg" alt="Pārtikas gofrēti vakuuma maisi 150x200mm, PA/PE, 82 mikroni" style="width:100%;height:100%;object-fit:cover;" loading="lazy"></div>
+        <div class="prod-img"><img src="https://www.tarapro.lv/image/cache/catalog/Bags/Vacuum%20bags/vakuuma-maisi-250x350-mm-pape-65-mikroni-1200x630.jpg" alt="Pārtikas vakuuma maisi 250x350mm, PA/PE, 65 mikroni" style="width:100%;height:100%;object-fit:cover;" loading="lazy"></div>
         <div class="prod-body">
-          <h4>Pārtikas gofrēti vakuuma maisi 150x200mm, PA/PE, 82 mikroni</h4>
+          <h4>Pārtikas vakuuma maisi 250x350mm, PA/PE, 65 mikroni</h4>
           <div class="price">€0.05</div>
         </div>
       </div>
