@@ -31,9 +31,24 @@
   nav{display:flex;gap:32px;font-size:15px;font-weight:500;}
   nav a{color:var(--ink);text-decoration:none;opacity:0.75;}
   nav a:hover{opacity:1;}
-  .lang-switch{display:flex;gap:8px;font-size:13px;font-weight:600;}
-  .lang-switch span{padding:4px 8px;border-radius:6px;cursor:pointer;opacity:0.5;}
-  .lang-switch span.active{background:var(--sage-light);color:var(--sage);opacity:1;}
+  .lang-switch{position:relative;font-size:13px;font-weight:600;}
+  .lang-current{
+    display:flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;
+    cursor:pointer;border:1px solid var(--line);background:#fff;
+  }
+  .lang-dropdown{
+    display:none;position:absolute;top:calc(100% + 6px);right:0;background:#fff;
+    border:1px solid var(--line);border-radius:12px;padding:6px;min-width:170px;
+    box-shadow:0 12px 28px rgba(0,0,0,0.1);z-index:10;
+  }
+  .lang-switch:hover .lang-dropdown{display:block;}
+  .lang-dropdown a{
+    display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:8px;
+    text-decoration:none;color:var(--ink);font-size:13px;font-weight:600;
+  }
+  .lang-dropdown a:hover{background:var(--sage-light);color:var(--sage);}
+  .lang-dropdown a.active{background:var(--sage-light);color:var(--sage);}
+  .flag{font-size:16px;line-height:1;}
   .header-actions{display:flex;align-items:center;gap:22px;}
   .cart-btn{
     background:var(--ink);color:#fff;border:none;border-radius:999px;
@@ -140,7 +155,17 @@
     </nav>
     <div class="header-actions">
       <div class="lang-switch">
-        <span class="active">LV</span><span>RU</span><span>EN</span>
+        <div class="lang-current"><span class="flag">🇱🇻</span> LV ▾</div>
+        <div class="lang-dropdown">
+          <a href="#" class="active"><span class="flag">🇱🇻</span> Latviski</a>
+          <a href="#"><span class="flag">🇬🇧</span> English</a>
+          <a href="#"><span class="flag">🇩🇪</span> Deutsch</a>
+          <a href="#"><span class="flag">🇱🇹</span> Lietuvių</a>
+          <a href="#"><span class="flag">🇪🇪</span> Eesti</a>
+          <a href="#"><span class="flag">🇫🇮</span> Suomi</a>
+          <a href="#"><span class="flag">🇸🇪</span> Svenska</a>
+          <a href="#"><span class="flag">🇳🇱</span> Nederlands</a>
+        </div>
       </div>
       <button class="cart-btn">Корзина · 0</button>
     </div>
