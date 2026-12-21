@@ -210,8 +210,70 @@
     .prod-body h4{font-size:13px;}
   }
 </style>
+
+<!-- Google Analytics 4 (G-GDZZB0Z2VW) - shared property with goodcow.eu; lazy-loaded after cookie consent only, same pattern as goodcow.eu -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  // GA4 is lazy-loaded only after explicit cookie consent (same pattern as goodcow.eu)
+</script>
+
+<script>
+  window.__loadGA4 = function(){
+    if(window.__ga4Loaded) return;
+    window.__ga4Loaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-GDZZB0Z2VW';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-GDZZB0Z2VW', { 'anonymize_ip': true });
+  };
+</script>
+
+<style>
+  .cookie-banner{
+    position:fixed;bottom:0;left:0;right:0;z-index:100;
+    background:var(--ink);color:#fff;padding:18px 24px;
+    display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;
+    font-size:13px;box-shadow:0 -8px 24px rgba(0,0,0,0.2);
+  }
+  .cookie-banner p{max-width:560px;margin:0;color:rgba(255,255,255,0.85);}
+  .cookie-banner a{color:#fff;text-decoration:underline;}
+  .cookie-btns{display:flex;gap:10px;}
+  .cookie-btn{border:none;border-radius:3px;padding:10px 18px;font-size:13px;font-weight:700;cursor:pointer;}
+  .cookie-accept{background:var(--accent);color:#fff;}
+  .cookie-decline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.4);}
+  .cookie-banner.hidden{display:none;}
+</style>
 </head>
 <body>
+
+<div class="cookie-banner" id="cookie-banner">
+  <p>Mēs izmantojam sīkdatnes analītikai, lai uzlabotu vietnes darbību. <a href="#">Uzzināt vairāk</a></p>
+  <div class="cookie-btns">
+    <button class="cookie-btn cookie-decline" onclick="handleCookieConsent(false)">Noraidīt</button>
+    <button class="cookie-btn cookie-accept" onclick="handleCookieConsent(true)">Piekrītu</button>
+  </div>
+</div>
+<script>
+  function handleCookieConsent(granted){
+    document.getElementById('cookie-banner').classList.add('hidden');
+    localStorage.setItem('gc-cookie-consent', granted ? 'granted' : 'denied');
+    if(granted && typeof window.__loadGA4 === 'function'){
+      window.__loadGA4();
+    }
+  }
+  (function(){
+    var saved = localStorage.getItem('gc-cookie-consent');
+    if(saved){
+      document.getElementById('cookie-banner').classList.add('hidden');
+      if(saved === 'granted' && typeof window.__loadGA4 === 'function'){
+        window.__loadGA4();
+      }
+    }
+  })();
+</script>
 
 <input type="checkbox" id="nav-toggle">
 <header>
